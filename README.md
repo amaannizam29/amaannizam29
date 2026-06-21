@@ -1,11 +1,15 @@
 ## Amaan Nizam (Sahil)
 Mechatronics Engineering @ THWS Schweinfurt. UAV avionics, robotics, applied ML, IoT hardware.
 
-### Building
-- **TriFlight** — Fixed-wing UAV avionics. ArduPilot/MAVLink, F405 Wing FC, six-criterion hardware trade study, Python pymavlink telemetry logger verified against SITL. Dean approved.
-- **JarvisOS** — Self-hosted multi-agent AI assistant. FastAPI, 28-tool agent loop, pgvector + knowledge-graph memory, multi-provider LLM routing (NVIDIA NIM primary), voice pipeline, Docker.
-- **AllyLens OS** — Workplace inclusion platform, 19 behavioral lenses, real-time coaching. Science Equality Award 2026, THWS.
-- **FluxTation** — IoT power-bank rental kiosks. 1st Prize THWS Campus Startup Day, FLIGHT Accelerator 2026.
+### UAV Stack
+- **TriFlight** — Fixed-wing UAV avionics research. ArduPilot/MAVLink, F405 Wing FC, six-criterion hardware trade study, Python pymavlink telemetry logger verified against SITL. Dean approved. [repo](https://github.com/amaannizam29/triflight-avionics-research)
+- **UAV Failure Detection** — Closed-loop predictive failure detection. Multi-label ML flags battery/GPS/compass/motor faults from MAVLink telemetry, safety-aware operator console, live command-out to vehicle. CSV/SITL/real-FC schema-compatible. [repo](https://github.com/amaannizam29/uav-failure-detection)
+- **UAV Integration Hardware** — Custom Fusion 360 CAD for VTOL integration. Vibration-aware lift-motor mounts, cam-locked battery tray for CG stability through transition. STEP + native files. [repo](https://github.com/amaannizam29/uav-integration-hardware)
+
+### Other Work
+- **JarvisOS** — Self-hosted multi-agent AI assistant. FastAPI, 28-tool agent loop, pgvector + knowledge-graph memory, multi-provider LLM routing (NVIDIA NIM primary), voice pipeline, Docker. [repo](https://github.com/amaannizam29/jarvis)
+- **AllyLens OS** — Workplace inclusion platform, 19 behavioral lenses, real-time coaching. Science Equality Award 2026, THWS. [site](https://allylens.netlify.app)
+- **FluxTation** — IoT power-bank rental kiosks. 1st Prize THWS Campus Startup Day, FLIGHT Accelerator 2026. [site](https://fluxtation.com)
 
 ### Stack
 Python · C++ (embedded) · MATLAB · ArduPilot/MAVLink · Fusion 360 · FastAPI · Next.js · Docker · pgvector · Arduino / Raspberry Pi
