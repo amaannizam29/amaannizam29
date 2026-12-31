@@ -1,6 +1,6 @@
 # LaSahil
 
-I'm **Amaan Nizam**. Most people know me as Sahil. The *La* stands for something I live by: **Life is Art**.
+I'm **Amaan (Sahil) Nizam**. Most people know me as Sahil. The *La* stands for something I live by: **Life is Art**.
 
 I say yes, then I build it. The projects change. I stay the same.
 
